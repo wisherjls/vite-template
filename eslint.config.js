@@ -17,7 +17,8 @@ export default [
     languageOptions: {
       ecmaVersion: "latest",
       sourceType: "module",
-      globals: globals.node,
+      // Use browser globals for a Vite/browser-targeted project
+      globals: globals.browser,
     },
     rules: {
       ...js.configs.recommended.rules,
@@ -107,3 +108,4 @@ export default [
   },
   prettier,
 ];
+
